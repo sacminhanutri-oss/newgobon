@@ -1,10 +1,4 @@
 [[redirects]]
-  from = "/boas-vindas"
-  to = "https://remixbranch.com/boas-vindas"
-  status = 200
-  force = true
-
-[[redirects]]
   from = "/up1"
   to = "https://remixbranch.com/up1"
   status = 200
